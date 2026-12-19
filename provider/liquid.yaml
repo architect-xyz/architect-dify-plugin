@@ -1,6 +1,6 @@
 provider: liquid
 label:
-  en_US: Liquid Inference
+  en_US: Architect Inference
 description:
   en_US: Models from competing providers, ranked by price for each request.
 icon_small:
@@ -14,9 +14,9 @@ icon_large_dark:
 background: "#F1EFED"
 help:
   title:
-    en_US: Get your API key from Liquid Inference
+    en_US: Get your API key from Architect Inference
   url:
-    en_US: https://app.inference.ai.exchange
+    en_US: https://architect.co/inference/docs/keys
 supported_model_types:
   - llm
 configurate_methods:
