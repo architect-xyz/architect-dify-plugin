@@ -6,6 +6,8 @@ label:
   en_US: Architect Inference
 description:
   en_US: Architect Inference is an auction exchange for LLM inference. Providers compete for each request, and you pay for the tokens used.
+tags:
+  - utilities
 icon: icon.svg
 icon_dark: icon-dark.svg
 resource:
