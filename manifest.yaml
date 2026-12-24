@@ -3,9 +3,9 @@ type: plugin
 author: architect-xyz
 name: liquid
 label:
-  en_US: Liquid Inference
+  en_US: Architect Inference
 description:
-  en_US: Liquid Inference is an auction exchange for LLM inference. Providers compete for each request, and you pay for the tokens used.
+  en_US: Architect Inference is an auction exchange for LLM inference. Providers compete for each request, and you pay for the tokens used.
 icon: icon.svg
 icon_dark: icon-dark.svg
 resource:
